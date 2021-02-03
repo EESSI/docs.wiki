@@ -1,4 +1,8 @@
-We have created a small throwaway Slurm cluster to experiment with the EESSI pilot repository, thanks to the generous sponsoring by AWS.
+![Cluster-in-the-Cloud](https://cluster-in-the-cloud.readthedocs.io/en/latest/_static/logo.png)
+
+We have created a small throwaway Slurm cluster to experiment with the EESSI pilot repository, thanks to the generous sponsoring by AWS,
+using [Cluster-in-the-Cloud](https://cluster-in-the-cloud.readthedocs.io).
+
 
 ## Lifetime
 
