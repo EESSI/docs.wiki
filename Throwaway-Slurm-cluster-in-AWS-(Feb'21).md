@@ -23,10 +23,10 @@ Required information:
 
 ## Logging in
 
-To log in, use your personal account to SSH into the login node of the cluster:
+To log in, use your personal account to SSH into the login node of the cluster (IP: `3.250.138.103`):
 
 ```
-ssh kehoste@3.250.138.103
+ssh YOUR_USER_NAME_GOES_HERE@3.250.138.103
 ```
 
 ## Available resources
