@@ -23,10 +23,10 @@ Required information:
 
 ## Logging in
 
-To log in, use your personal account to SSH into the login node of the cluster (IP: `3.250.138.103`):
+To log in, use your personal account to SSH into the login node of the cluster (you should be informed which hostname to use)
 
 ```
-ssh YOUR_USER_NAME_GOES_HERE@test-cluster.eessi-hpc.org
+ssh YOUR_USER_NAME_GOES_HERE@HOSTNAME_GOES_HERE
 ```
 
 ## Available resources
